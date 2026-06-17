@@ -1,0 +1,8 @@
+li{
+    list-style-type:revert-layer;
+}
+h1{
+    text-shadow: yellow 1px 0 10px ,green 2px 2px 10px;
+    color: blue;
+
+}
